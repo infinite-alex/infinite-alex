@@ -22,7 +22,9 @@ Computer Science student at Titu Maiorescu University (Bucharest). I work mostly
 - Reviewed 5 PRs adding PHPUnit tests: [#65650](https://core.trac.wordpress.org/ticket/65650) `status_header()`, [#65651](https://core.trac.wordpress.org/ticket/65651) `get_temp_dir()`, [#65653](https://core.trac.wordpress.org/ticket/65653) `wp_get_update_php_url()`, [#65654](https://core.trac.wordpress.org/ticket/65654) `get_dirsize()`, [#65655](https://core.trac.wordpress.org/ticket/65655) `wp_die()`.
 
 ### AI Team
-- [wp-bench](https://github.com/WordPress/wp-bench): running the official WordPress AI benchmark with a local model (Ollama, qwen2.5-coder 7B) and documenting setup issues. Full 350-test results coming soon.
+- [wp-bench](https://github.com/WordPress/wp-bench): ran the official WordPress AI benchmark with a local model (Ollama, qwen2.5-coder 7B) and documented setup issues.
+  - 180 of 350 tests: **37 passed (20.6%)**, ~25 s per test on CPU.
+  - Strong on classic PHP APIs (cron 4/7, hooks 4/8, caching 4/9); 0 passes on newer APIs (HTML API 0/10, Interactivity API 0/11, block bindings 0/6).
 
 ### Openverse
 - [Openverse #1657](https://github.com/WordPress/openverse/issues/1657): adding code coverage (pytest-cov) to the catalog. *In progress.*
