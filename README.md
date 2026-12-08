@@ -2,7 +2,8 @@
 
 Computer Science student at Titu Maiorescu University (Bucharest). I work mostly with **Java & Spring Boot** and **Python**, and I'm currently contributing to **WordPress** through the [WordPress Credits](https://learn.wordpress.org/course/wordpress-credits-intro-to-contribution/) program (Nov 2026 – Jan 2027).
 
-🔗 WordPress.org profile: [@radulescualexandra5](https://profiles.wordpress.org/radulescualexandra5/)
+🔗 WordPress.org profile: [@radulescualexandra5](https://profiles.wordpress.org/radulescualexandra5/)  
+📝 Blog with every contribution, step by step (in Romanian): [alexandraradulescu5.wordpress.com](https://alexandraradulescu5.wordpress.com/) · [full list](https://alexandraradulescu5.wordpress.com/toate-contributiile/)
 
 ## 🧪 WordPress contributions
 
@@ -22,7 +23,8 @@ Computer Science student at Titu Maiorescu University (Bucharest). I work mostly
 - Reviewed 5 PRs adding PHPUnit tests: [#65650](https://core.trac.wordpress.org/ticket/65650) `status_header()`, [#65651](https://core.trac.wordpress.org/ticket/65651) `get_temp_dir()`, [#65653](https://core.trac.wordpress.org/ticket/65653) `wp_get_update_php_url()`, [#65654](https://core.trac.wordpress.org/ticket/65654) `get_dirsize()`, [#65655](https://core.trac.wordpress.org/ticket/65655) `wp_die()`.
 
 ### AI Team
-- [wp-bench](https://github.com/WordPress/wp-bench): ran the official WordPress AI benchmark with a local model (Ollama, qwen2.5-coder 7B) and documented setup issues.
+- [AI Team Handbook](https://make.wordpress.org/ai/handbook/): reported a broken link, outdated meeting info and missing wp-bench docs in #core-ai.
+- [wp-bench](https://github.com/WordPress/wp-bench) ([issue #96](https://github.com/WordPress/wp-bench/issues/96)): ran the official WordPress AI benchmark with a local model (Ollama, qwen2.5-coder 7B) and documented setup issues.
   - 180 of 350 tests: **37 passed (20.6%)**, ~25 s per test on CPU.
   - Strong on classic PHP APIs (cron 4/7, hooks 4/8, caching 4/9); 0 passes on newer APIs (HTML API 0/10, Interactivity API 0/11, block bindings 0/6).
 
