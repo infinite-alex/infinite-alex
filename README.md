@@ -3,7 +3,7 @@
 Computer Science student at Titu Maiorescu University (Bucharest). I work mostly with **Java & Spring Boot** and **Python**, and I'm currently contributing to **WordPress** through the [WordPress Credits](https://learn.wordpress.org/course/wordpress-credits-intro-to-contribution/) program (Nov 2026 – Jan 2027).
 
 🔗 WordPress.org profile: [@radulescualexandra5](https://profiles.wordpress.org/radulescualexandra5/)  
-📝 Blog with every contribution, step by step (in Romanian): [alexandraradulescu5.wordpress.com](https://alexandraradulescu5.wordpress.com/) · [full list](https://alexandraradulescu5.wordpress.com/toate-contributiile/)
+📝 Blog with every contribution, step by step: [alexandraradulescu5.wordpress.com](https://alexandraradulescu5.wordpress.com/) · [full list](https://alexandraradulescu5.wordpress.com/contributions/)
 
 ## 🧪 WordPress contributions
 
